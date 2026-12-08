@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetched_at": "2026-12-08T02:15:55.778Z",
-  "count": 11,
+  "fetched_at": "2026-12-08T18:44:23.583Z",
+  "count": 12,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
@@ -22,6 +22,11 @@
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "context_length": 262144
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "context_length": 1048576
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
