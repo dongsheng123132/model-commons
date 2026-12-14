@@ -2,6 +2,8 @@
 
 **Maintainer / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)**
 
+本项目的官网卡片：[模型公社 · Model Commons](https://www.hequbing.com/#p-model-commons)
+
 An evidence-first public registry for free, trial, local, and low-cost AI model supply.
 
 **Who it is for.** People building AI tooling who need to know, before wiring a provider in, whether a "free tier" is still free, still available in their region, and still documented by the vendor. Also for anyone maintaining compatibility recipes for local tools such as Pi, Claude Code, Codex and OpenCode.
@@ -59,3 +61,13 @@ GitHub Actions monitors the whitelist in [`registry/sources.json`](registry/sour
 6. `opencode-zen-free-models` — OpenCode Zen's free-model documentation
 
 Every run publishes a small observation snapshot and keeps one open Issue per repeated source failure or missing monitored assertion. It also keeps the single `registry-stale` issue in sync with the entries whose recheck deadline has passed: an existing Issue gets its body rewritten on each run (latest overdue list plus timestamp), and it is closed once nothing is overdue. The monitor never marks an offer as verified, renews a deadline, applies for a credential, or handles user traffic; those decisions require public evidence and review.
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [AI 优化大师](https://github.com/dongsheng123132/ai-optimize-master): 审计同时安装的多个 AI 工具的技能目录：同名重复、断链引用、过期配置。只读扫描、改动可回滚。
+- [科研平权 · Personal Science](https://github.com/dongsheng123132/personal-science): 21 个在家就能做的实验：每页写清要什么、怎么做、坑在哪、怎么算做成，失败的也收。CC0，随便抄。
+- [U-Link Core](https://github.com/dongsheng123132/u-link-core): 开源自托管的远程执行层：目标机主动出站连自己的 relay，CLI/JSON/MCP 与桌面端可跑命令、传文件、看屏幕并留审计。设备密钥配对、审批后上线。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-model-commons)。
