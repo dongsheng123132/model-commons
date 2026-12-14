@@ -2,7 +2,7 @@
 
 **Maintainer / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)**
 
-本项目的官网卡片：[模型公社 · Model Commons](https://www.hequbing.com/#p-model-commons)
+本项目在官网的专页：[模型公社 · Model Commons](https://www.hequbing.com/projects/model-commons)
 
 An evidence-first public registry for free, trial, local, and low-cost AI model supply.
 
@@ -70,4 +70,3 @@ Every run publishes a small observation snapshot and keeps one open Issue per re
 - [科研平权 · Personal Science](https://github.com/dongsheng123132/personal-science): 21 个在家就能做的实验：每页写清要什么、怎么做、坑在哪、怎么算做成，失败的也收。CC0，随便抄。
 - [U-Link Core](https://github.com/dongsheng123132/u-link-core): 开源自托管的远程执行层：目标机主动出站连自己的 relay，CLI/JSON/MCP 与桌面端可跑命令、传文件、看屏幕并留审计。设备密钥配对、审批后上线。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-model-commons)。
