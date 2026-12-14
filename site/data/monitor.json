@@ -1,20 +1,20 @@
 {
   "schema": "model-commons.monitor/v1",
-  "generated_at": "2026-12-13T21:54:15.871Z",
+  "generated_at": "2026-12-14T14:27:43.586Z",
   "sources": {
     "openrouter-free-models": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T21:54:15.871Z",
-      "last_success_at": "2026-12-13T21:54:15.871Z",
+      "last_attempt_at": "2026-12-14T14:27:43.586Z",
+      "last_success_at": "2026-12-14T14:27:43.586Z",
       "http_status": 200,
-      "content_sha256": "340439e0349e94b31b3b140a0f6a53b9204f1b2c358bd2430c3da88a222d0c60",
+      "content_sha256": "053156c8c68f8f6d90e9a1b7ce5a538b0a44bae8e252a585a46d6464b7137936",
       "failure_streak": 0,
-      "item_count": 11
+      "item_count": 13
     },
     "bai-promotions-en": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T21:54:15.871Z",
-      "last_success_at": "2026-12-13T21:54:15.871Z",
+      "last_attempt_at": "2026-12-14T14:27:43.586Z",
+      "last_success_at": "2026-12-14T14:27:43.586Z",
       "http_status": 200,
       "content_sha256": "af4bc237acc44c2ce314f8821f5d816fbba56835c5c00bfda694319d2e0f7510",
       "failure_streak": 0,
@@ -28,8 +28,8 @@
     },
     "bai-api-docs-en": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T21:54:15.871Z",
-      "last_success_at": "2026-12-13T21:54:15.871Z",
+      "last_attempt_at": "2026-12-14T14:27:43.586Z",
+      "last_success_at": "2026-12-14T14:27:43.586Z",
       "http_status": 200,
       "content_sha256": "d3c72745d84ad491c366089d286084e83ce80dd9a44c0424d66cc32311d67343",
       "failure_streak": 0,
@@ -39,8 +39,8 @@
     },
     "gemini-pricing-en": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T21:54:15.871Z",
-      "last_success_at": "2026-12-13T21:54:15.871Z",
+      "last_attempt_at": "2026-12-14T14:27:43.586Z",
+      "last_success_at": "2026-12-14T14:27:43.586Z",
       "http_status": 200,
       "content_sha256": "6fe9a5fe4c4520710e24ce84b7745ed4c3025a6873a9a4a96862c0fbd62cafb8",
       "failure_streak": 0,
@@ -50,10 +50,10 @@
     },
     "groq-free-plan-limits": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T21:54:15.871Z",
-      "last_success_at": "2026-12-13T21:54:15.871Z",
+      "last_attempt_at": "2026-12-14T14:27:43.586Z",
+      "last_success_at": "2026-12-14T14:27:43.586Z",
       "http_status": 200,
-      "content_sha256": "3dd424f8a8fecd3da23e03571921d82e57a3576b9b413904fc6f9ba3c852d456",
+      "content_sha256": "0a7f4cbb615cf542efa586988f90d61d7b5631351c9dac40d0656f6573c8eecc",
       "failure_streak": 0,
       "assertions": {
         "free-plan-limits-documented": "present"
@@ -61,8 +61,8 @@
     },
     "opencode-zen-free-models": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T21:54:15.871Z",
-      "last_success_at": "2026-12-13T21:54:15.871Z",
+      "last_attempt_at": "2026-12-14T14:27:43.586Z",
+      "last_success_at": "2026-12-14T14:27:43.586Z",
       "http_status": 200,
       "content_sha256": "a533975a88091d66ff5e94084e774058d556f5c55906242081cd3627025abca3",
       "failure_streak": 0,

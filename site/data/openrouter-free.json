@@ -1,12 +1,17 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetched_at": "2026-12-13T21:54:15.871Z",
-  "count": 11,
+  "fetched_at": "2026-12-14T14:27:43.586Z",
+  "count": 13,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "context_length": 262144
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context_length": 1048576
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -57,6 +62,11 @@
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "context_length": 1000000
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context_length": 1048576
     }
   ]
 }
