@@ -4,6 +4,10 @@
 
 An evidence-first public registry for free, trial, local, and low-cost AI model supply.
 
+**Who it is for.** People building AI tooling who need to know, before wiring a provider in, whether a "free tier" is still free, still available in their region, and still documented by the vendor. Also for anyone maintaining compatibility recipes for local tools such as Pi, Claude Code, Codex and OpenCode.
+
+**What problem it solves.** "Free model" lists go stale in weeks. A directory that only lists names teaches you nothing about expiry, region locks, or whether the offer was ever real. Here every entry must carry a first-party URL and a recheck date; the unattended monitor marks entries `stale` when the deadline passes, and a credible contradiction moves an entry to `disputed` instead of quietly deleting it.
+
 This is not a token pool. Users obtain and keep their own provider credentials.
 
 ## What belongs here
