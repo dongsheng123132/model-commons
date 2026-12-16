@@ -1,6 +1,6 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetched_at": "2026-12-15T14:07:45.470Z",
+  "fetched_at": "2026-12-16T08:41:21.681Z",
   "count": 13,
   "models": [
     {
@@ -29,11 +29,6 @@
       "context_length": 262144
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "context_length": 1048576
-    },
-    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
       "context_length": 256000
@@ -57,6 +52,11 @@
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "context_length": 262144
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "context_length": 100000
     },
     {
       "id": "scaledown/toolcall:free",
