@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetched_at": "2026-12-18T22:09:42.991Z",
-  "count": 13,
+  "fetched_at": "2026-12-19T05:25:52.037Z",
+  "count": 14,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
@@ -47,6 +47,11 @@
       "id": "nvidia/nemotron-3.5-super-vl:free",
       "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
       "context_length": 1000000
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "context_length": 1048576
     },
     {
       "id": "recursive/flint-v1.1:free",
