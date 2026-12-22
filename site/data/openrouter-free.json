@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetched_at": "2026-12-22T14:18:56.730Z",
-  "count": 15,
+  "fetched_at": "2026-12-22T23:16:39.432Z",
+  "count": 14,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
@@ -62,11 +62,6 @@
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "context_length": 262144
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "context_length": 100000
     },
     {
       "id": "scaledown/toolcall:free",
